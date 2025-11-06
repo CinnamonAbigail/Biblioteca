@@ -1,0 +1,553 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\PW3_AG\\ApiBiblioteca\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E316B685-31BA-4131-BADA-DC0339A7CF12}|ApiBiblioteca\\ApiBiblioteca.csproj|c:\\pw3_ag\\apibiblioteca\\apibiblioteca\\controllers\\agentecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E316B685-31BA-4131-BADA-DC0339A7CF12}|ApiBiblioteca\\ApiBiblioteca.csproj|solutionrelative:apibiblioteca\\controllers\\agentecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E316B685-31BA-4131-BADA-DC0339A7CF12}|ApiBiblioteca\\ApiBiblioteca.csproj|c:\\pw3_ag\\apibiblioteca\\apibiblioteca\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E316B685-31BA-4131-BADA-DC0339A7CF12}|ApiBiblioteca\\ApiBiblioteca.csproj|solutionrelative:apibiblioteca\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E316B685-31BA-4131-BADA-DC0339A7CF12}|ApiBiblioteca\\ApiBiblioteca.csproj|c:\\pw3_ag\\apibiblioteca\\apibiblioteca\\controllers\\contactocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E316B685-31BA-4131-BADA-DC0339A7CF12}|ApiBiblioteca\\ApiBiblioteca.csproj|solutionrelative:apibiblioteca\\controllers\\contactocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E316B685-31BA-4131-BADA-DC0339A7CF12}|ApiBiblioteca\\ApiBiblioteca.csproj|c:\\pw3_ag\\apibiblioteca\\apibiblioteca\\controllers\\prospectocontoller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E316B685-31BA-4131-BADA-DC0339A7CF12}|ApiBiblioteca\\ApiBiblioteca.csproj|solutionrelative:apibiblioteca\\controllers\\prospectocontoller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E316B685-31BA-4131-BADA-DC0339A7CF12}|ApiBiblioteca\\ApiBiblioteca.csproj|c:\\pw3_ag\\apibiblioteca\\apibiblioteca\\utils\\automapperprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E316B685-31BA-4131-BADA-DC0339A7CF12}|ApiBiblioteca\\ApiBiblioteca.csproj|solutionrelative:apibiblioteca\\utils\\automapperprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E316B685-31BA-4131-BADA-DC0339A7CF12}|ApiBiblioteca\\ApiBiblioteca.csproj|c:\\pw3_ag\\apibiblioteca\\apibiblioteca\\dto\\prospectocreadto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E316B685-31BA-4131-BADA-DC0339A7CF12}|ApiBiblioteca\\ApiBiblioteca.csproj|solutionrelative:apibiblioteca\\dto\\prospectocreadto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E316B685-31BA-4131-BADA-DC0339A7CF12}|ApiBiblioteca\\ApiBiblioteca.csproj|c:\\pw3_ag\\apibiblioteca\\apibiblioteca\\modelos\\agenteprospecto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E316B685-31BA-4131-BADA-DC0339A7CF12}|ApiBiblioteca\\ApiBiblioteca.csproj|solutionrelative:apibiblioteca\\modelos\\agenteprospecto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E316B685-31BA-4131-BADA-DC0339A7CF12}|ApiBiblioteca\\ApiBiblioteca.csproj|c:\\pw3_ag\\apibiblioteca\\apibiblioteca\\modelos\\prospecto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E316B685-31BA-4131-BADA-DC0339A7CF12}|ApiBiblioteca\\ApiBiblioteca.csproj|solutionrelative:apibiblioteca\\modelos\\prospecto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E316B685-31BA-4131-BADA-DC0339A7CF12}|ApiBiblioteca\\ApiBiblioteca.csproj|c:\\pw3_ag\\apibiblioteca\\apibiblioteca\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{E316B685-31BA-4131-BADA-DC0339A7CF12}|ApiBiblioteca\\ApiBiblioteca.csproj|solutionrelative:apibiblioteca\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E316B685-31BA-4131-BADA-DC0339A7CF12}|ApiBiblioteca\\ApiBiblioteca.csproj|c:\\pw3_ag\\apibiblioteca\\apibiblioteca\\context\\applicationdbcontextcrm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E316B685-31BA-4131-BADA-DC0339A7CF12}|ApiBiblioteca\\ApiBiblioteca.csproj|solutionrelative:apibiblioteca\\context\\applicationdbcontextcrm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E316B685-31BA-4131-BADA-DC0339A7CF12}|ApiBiblioteca\\ApiBiblioteca.csproj|c:\\pw3_ag\\apibiblioteca\\apibiblioteca\\dto\\contactocreadto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E316B685-31BA-4131-BADA-DC0339A7CF12}|ApiBiblioteca\\ApiBiblioteca.csproj|solutionrelative:apibiblioteca\\dto\\contactocreadto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E316B685-31BA-4131-BADA-DC0339A7CF12}|ApiBiblioteca\\ApiBiblioteca.csproj|c:\\pw3_ag\\apibiblioteca\\apibiblioteca\\modelos\\agente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E316B685-31BA-4131-BADA-DC0339A7CF12}|ApiBiblioteca\\ApiBiblioteca.csproj|solutionrelative:apibiblioteca\\modelos\\agente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E316B685-31BA-4131-BADA-DC0339A7CF12}|ApiBiblioteca\\ApiBiblioteca.csproj|c:\\pw3_ag\\apibiblioteca\\apibiblioteca\\controllers\\librocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E316B685-31BA-4131-BADA-DC0339A7CF12}|ApiBiblioteca\\ApiBiblioteca.csproj|solutionrelative:apibiblioteca\\controllers\\librocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E316B685-31BA-4131-BADA-DC0339A7CF12}|ApiBiblioteca\\ApiBiblioteca.csproj|c:\\pw3_ag\\apibiblioteca\\apibiblioteca\\controllers\\autorcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E316B685-31BA-4131-BADA-DC0339A7CF12}|ApiBiblioteca\\ApiBiblioteca.csproj|solutionrelative:apibiblioteca\\controllers\\autorcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E316B685-31BA-4131-BADA-DC0339A7CF12}|ApiBiblioteca\\ApiBiblioteca.csproj|c:\\pw3_ag\\apibiblioteca\\apibiblioteca\\dto\\agentedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E316B685-31BA-4131-BADA-DC0339A7CF12}|ApiBiblioteca\\ApiBiblioteca.csproj|solutionrelative:apibiblioteca\\dto\\agentedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E316B685-31BA-4131-BADA-DC0339A7CF12}|ApiBiblioteca\\ApiBiblioteca.csproj|c:\\pw3_ag\\apibiblioteca\\apibiblioteca\\dto\\contactodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E316B685-31BA-4131-BADA-DC0339A7CF12}|ApiBiblioteca\\ApiBiblioteca.csproj|solutionrelative:apibiblioteca\\dto\\contactodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E316B685-31BA-4131-BADA-DC0339A7CF12}|ApiBiblioteca\\ApiBiblioteca.csproj|c:\\pw3_ag\\apibiblioteca\\apibiblioteca\\dto\\agentecreadto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E316B685-31BA-4131-BADA-DC0339A7CF12}|ApiBiblioteca\\ApiBiblioteca.csproj|solutionrelative:apibiblioteca\\dto\\agentecreadto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E316B685-31BA-4131-BADA-DC0339A7CF12}|ApiBiblioteca\\ApiBiblioteca.csproj|c:\\pw3_ag\\apibiblioteca\\apibiblioteca\\context\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E316B685-31BA-4131-BADA-DC0339A7CF12}|ApiBiblioteca\\ApiBiblioteca.csproj|solutionrelative:apibiblioteca\\context\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E316B685-31BA-4131-BADA-DC0339A7CF12}|ApiBiblioteca\\ApiBiblioteca.csproj|c:\\pw3_ag\\apibiblioteca\\apibiblioteca\\modelos\\contacto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E316B685-31BA-4131-BADA-DC0339A7CF12}|ApiBiblioteca\\ApiBiblioteca.csproj|solutionrelative:apibiblioteca\\modelos\\contacto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E316B685-31BA-4131-BADA-DC0339A7CF12}|ApiBiblioteca\\ApiBiblioteca.csproj|c:\\pw3_ag\\apibiblioteca\\apibiblioteca\\modelos\\autor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E316B685-31BA-4131-BADA-DC0339A7CF12}|ApiBiblioteca\\ApiBiblioteca.csproj|solutionrelative:apibiblioteca\\modelos\\autor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E316B685-31BA-4131-BADA-DC0339A7CF12}|ApiBiblioteca\\ApiBiblioteca.csproj|c:\\pw3_ag\\apibiblioteca\\apibiblioteca\\dto\\prospectodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E316B685-31BA-4131-BADA-DC0339A7CF12}|ApiBiblioteca\\ApiBiblioteca.csproj|solutionrelative:apibiblioteca\\dto\\prospectodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E316B685-31BA-4131-BADA-DC0339A7CF12}|ApiBiblioteca\\ApiBiblioteca.csproj|c:\\pw3_ag\\apibiblioteca\\apibiblioteca\\modelos\\libro.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E316B685-31BA-4131-BADA-DC0339A7CF12}|ApiBiblioteca\\ApiBiblioteca.csproj|solutionrelative:apibiblioteca\\modelos\\libro.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\PW3_AG\\ApiBiblioteca\\ApiBiblioteca\\Migrations\\20251020145448_Inicial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:ApiBiblioteca\\Migrations\\20251020145448_Inicial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\PW3_AG\\ApiBiblioteca\\ApiBiblioteca\\Migrations\\20251020143317_Inicio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:ApiBiblioteca\\Migrations\\20251020143317_Inicio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\PW3_AG\\ApiBiblioteca\\ApiBiblioteca\\Migrations\\20251020143027_Inicial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:ApiBiblioteca\\Migrations\\20251020143027_Inicial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\PW3_AG\\ApiBiblioteca\\ApiBiblioteca\\Migrations\\20251020142918_Inicial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:ApiBiblioteca\\Migrations\\20251020142918_Inicial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\PW3_AG\\ApiBiblioteca\\ApiBiblioteca\\Migrations\\20251020142849_Inicial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:ApiBiblioteca\\Migrations\\20251020142849_Inicial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\PW3_AG\\ApiBiblioteca\\ApiBiblioteca\\Migrations\\20251020142758_Inicial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:ApiBiblioteca\\Migrations\\20251020142758_Inicial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E316B685-31BA-4131-BADA-DC0339A7CF12}|ApiBiblioteca\\ApiBiblioteca.csproj|c:\\pw3_ag\\apibiblioteca\\apibiblioteca\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{E316B685-31BA-4131-BADA-DC0339A7CF12}|ApiBiblioteca\\ApiBiblioteca.csproj|solutionrelative:apibiblioteca\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E316B685-31BA-4131-BADA-DC0339A7CF12}|ApiBiblioteca\\ApiBiblioteca.csproj|c:\\pw3_ag\\apibiblioteca\\apibiblioteca\\migrations\\20251020145756_inicial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E316B685-31BA-4131-BADA-DC0339A7CF12}|ApiBiblioteca\\ApiBiblioteca.csproj|solutionrelative:apibiblioteca\\migrations\\20251020145756_inicial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E316B685-31BA-4131-BADA-DC0339A7CF12}|ApiBiblioteca\\ApiBiblioteca.csproj|c:\\pw3_ag\\apibiblioteca\\apibiblioteca\\migrations\\20251027143516_3_agentesprospectos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E316B685-31BA-4131-BADA-DC0339A7CF12}|ApiBiblioteca\\ApiBiblioteca.csproj|solutionrelative:apibiblioteca\\migrations\\20251027143516_3_agentesprospectos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E316B685-31BA-4131-BADA-DC0339A7CF12}|ApiBiblioteca\\ApiBiblioteca.csproj|c:\\pw3_ag\\apibiblioteca\\apibiblioteca\\migrations\\20251027135244_2_c.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E316B685-31BA-4131-BADA-DC0339A7CF12}|ApiBiblioteca\\ApiBiblioteca.csproj|solutionrelative:apibiblioteca\\migrations\\20251027135244_2_c.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 20,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "20251027143516_3_agentesprospectos.cs",
+              "DocumentMoniker": "C:\\PW3_AG\\ApiBiblioteca\\ApiBiblioteca\\Migrations\\20251027143516_3_agentesprospectos.cs",
+              "RelativeDocumentMoniker": "ApiBiblioteca\\Migrations\\20251027143516_3_agentesprospectos.cs",
+              "ToolTip": "C:\\PW3_AG\\ApiBiblioteca\\ApiBiblioteca\\Migrations\\20251027143516_3_agentesprospectos.cs",
+              "RelativeToolTip": "ApiBiblioteca\\Migrations\\20251027143516_3_agentesprospectos.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-27T14:35:16.968Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AgenteProspecto.cs",
+              "DocumentMoniker": "C:\\PW3_AG\\ApiBiblioteca\\ApiBiblioteca\\Modelos\\AgenteProspecto.cs",
+              "RelativeDocumentMoniker": "ApiBiblioteca\\Modelos\\AgenteProspecto.cs",
+              "ToolTip": "C:\\PW3_AG\\ApiBiblioteca\\ApiBiblioteca\\Modelos\\AgenteProspecto.cs",
+              "RelativeToolTip": "ApiBiblioteca\\Modelos\\AgenteProspecto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-27T14:22:45.09Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ContactoController.cs",
+              "DocumentMoniker": "C:\\PW3_AG\\ApiBiblioteca\\ApiBiblioteca\\Controllers\\ContactoController.cs",
+              "RelativeDocumentMoniker": "ApiBiblioteca\\Controllers\\ContactoController.cs",
+              "ToolTip": "C:\\PW3_AG\\ApiBiblioteca\\ApiBiblioteca\\Controllers\\ContactoController.cs",
+              "RelativeToolTip": "ApiBiblioteca\\Controllers\\ContactoController.cs",
+              "ViewState": "AgIAAHYAAAAAAAAAAAAuwI0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-27T13:58:46.653Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ContactoCreaDTO.cs",
+              "DocumentMoniker": "C:\\PW3_AG\\ApiBiblioteca\\ApiBiblioteca\\Dto\\ContactoCreaDTO.cs",
+              "RelativeDocumentMoniker": "ApiBiblioteca\\Dto\\ContactoCreaDTO.cs",
+              "ToolTip": "C:\\PW3_AG\\ApiBiblioteca\\ApiBiblioteca\\Dto\\ContactoCreaDTO.cs",
+              "RelativeToolTip": "ApiBiblioteca\\Dto\\ContactoCreaDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-27T13:56:05.578Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "ContactoDTO.cs",
+              "DocumentMoniker": "C:\\PW3_AG\\ApiBiblioteca\\ApiBiblioteca\\Dto\\ContactoDTO.cs",
+              "RelativeDocumentMoniker": "ApiBiblioteca\\Dto\\ContactoDTO.cs",
+              "ToolTip": "C:\\PW3_AG\\ApiBiblioteca\\ApiBiblioteca\\Dto\\ContactoDTO.cs",
+              "RelativeToolTip": "ApiBiblioteca\\Dto\\ContactoDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-27T13:54:17.999Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "20251027135244_2_C.cs",
+              "DocumentMoniker": "C:\\PW3_AG\\ApiBiblioteca\\ApiBiblioteca\\Migrations\\20251027135244_2_C.cs",
+              "RelativeDocumentMoniker": "ApiBiblioteca\\Migrations\\20251027135244_2_C.cs",
+              "ToolTip": "C:\\PW3_AG\\ApiBiblioteca\\ApiBiblioteca\\Migrations\\20251027135244_2_C.cs",
+              "RelativeToolTip": "ApiBiblioteca\\Migrations\\20251027135244_2_C.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-27T13:52:44.216Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Contacto.cs",
+              "DocumentMoniker": "C:\\PW3_AG\\ApiBiblioteca\\ApiBiblioteca\\Modelos\\Contacto.cs",
+              "RelativeDocumentMoniker": "ApiBiblioteca\\Modelos\\Contacto.cs",
+              "ToolTip": "C:\\PW3_AG\\ApiBiblioteca\\ApiBiblioteca\\Modelos\\Contacto.cs",
+              "RelativeToolTip": "ApiBiblioteca\\Modelos\\Contacto.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-27T13:38:13.665Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ProspectoContoller.cs",
+              "DocumentMoniker": "C:\\PW3_AG\\ApiBiblioteca\\ApiBiblioteca\\Controllers\\ProspectoContoller.cs",
+              "RelativeDocumentMoniker": "ApiBiblioteca\\Controllers\\ProspectoContoller.cs",
+              "ToolTip": "C:\\PW3_AG\\ApiBiblioteca\\ApiBiblioteca\\Controllers\\ProspectoContoller.cs",
+              "RelativeToolTip": "ApiBiblioteca\\Controllers\\ProspectoContoller.cs",
+              "ViewState": "AgIAAFQAAAAAAAAAAAAuwGkAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T14:37:39.006Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AutoMapperProfile.cs",
+              "DocumentMoniker": "C:\\PW3_AG\\ApiBiblioteca\\ApiBiblioteca\\Utils\\AutoMapperProfile.cs",
+              "RelativeDocumentMoniker": "ApiBiblioteca\\Utils\\AutoMapperProfile.cs",
+              "ToolTip": "C:\\PW3_AG\\ApiBiblioteca\\ApiBiblioteca\\Utils\\AutoMapperProfile.cs",
+              "RelativeToolTip": "ApiBiblioteca\\Utils\\AutoMapperProfile.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAQwBEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T14:02:13.956Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "ProspectoDTO.cs",
+              "DocumentMoniker": "C:\\PW3_AG\\ApiBiblioteca\\ApiBiblioteca\\Dto\\ProspectoDTO.cs",
+              "RelativeDocumentMoniker": "ApiBiblioteca\\Dto\\ProspectoDTO.cs",
+              "ToolTip": "C:\\PW3_AG\\ApiBiblioteca\\ApiBiblioteca\\Dto\\ProspectoDTO.cs",
+              "RelativeToolTip": "ApiBiblioteca\\Dto\\ProspectoDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T13:45:54.577Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ProspectoCreaDto.cs",
+              "DocumentMoniker": "C:\\PW3_AG\\ApiBiblioteca\\ApiBiblioteca\\Dto\\ProspectoCreaDto.cs",
+              "RelativeDocumentMoniker": "ApiBiblioteca\\Dto\\ProspectoCreaDto.cs",
+              "ToolTip": "C:\\PW3_AG\\ApiBiblioteca\\ApiBiblioteca\\Dto\\ProspectoCreaDto.cs",
+              "RelativeToolTip": "ApiBiblioteca\\Dto\\ProspectoCreaDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T13:45:39.714Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "AgenteDTO.cs",
+              "DocumentMoniker": "C:\\PW3_AG\\ApiBiblioteca\\ApiBiblioteca\\Dto\\AgenteDTO.cs",
+              "RelativeDocumentMoniker": "ApiBiblioteca\\Dto\\AgenteDTO.cs",
+              "ToolTip": "C:\\PW3_AG\\ApiBiblioteca\\ApiBiblioteca\\Dto\\AgenteDTO.cs",
+              "RelativeToolTip": "ApiBiblioteca\\Dto\\AgenteDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T13:45:09.037Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "AgenteCreaDTO.cs",
+              "DocumentMoniker": "C:\\PW3_AG\\ApiBiblioteca\\ApiBiblioteca\\Dto\\AgenteCreaDTO.cs",
+              "RelativeDocumentMoniker": "ApiBiblioteca\\Dto\\AgenteCreaDTO.cs",
+              "ToolTip": "C:\\PW3_AG\\ApiBiblioteca\\ApiBiblioteca\\Dto\\AgenteCreaDTO.cs",
+              "RelativeToolTip": "ApiBiblioteca\\Dto\\AgenteCreaDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T13:44:53.215Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "20251020145756_Inicial.cs",
+              "DocumentMoniker": "C:\\PW3_AG\\ApiBiblioteca\\ApiBiblioteca\\Migrations\\20251020145756_Inicial.cs",
+              "RelativeDocumentMoniker": "ApiBiblioteca\\Migrations\\20251020145756_Inicial.cs",
+              "ToolTip": "C:\\PW3_AG\\ApiBiblioteca\\ApiBiblioteca\\Migrations\\20251020145756_Inicial.cs",
+              "RelativeToolTip": "ApiBiblioteca\\Migrations\\20251020145756_Inicial.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T14:57:56.266Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "20251020145448_Inicial.cs",
+              "DocumentMoniker": "C:\\PW3_AG\\ApiBiblioteca\\ApiBiblioteca\\Migrations\\20251020145448_Inicial.cs",
+              "RelativeDocumentMoniker": "ApiBiblioteca\\Migrations\\20251020145448_Inicial.cs",
+              "ToolTip": "C:\\PW3_AG\\ApiBiblioteca\\ApiBiblioteca\\Migrations\\20251020145448_Inicial.cs",
+              "RelativeToolTip": "ApiBiblioteca\\Migrations\\20251020145448_Inicial.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T14:54:48.633Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ApplicationDBContextCRM.cs",
+              "DocumentMoniker": "C:\\PW3_AG\\ApiBiblioteca\\ApiBiblioteca\\Context\\ApplicationDBContextCRM.cs",
+              "RelativeDocumentMoniker": "ApiBiblioteca\\Context\\ApplicationDBContextCRM.cs",
+              "ToolTip": "C:\\PW3_AG\\ApiBiblioteca\\ApiBiblioteca\\Context\\ApplicationDBContextCRM.cs",
+              "RelativeToolTip": "ApiBiblioteca\\Context\\ApplicationDBContextCRM.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAxwCMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T14:44:45.157Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "20251020143317_Inicio.cs",
+              "DocumentMoniker": "C:\\PW3_AG\\ApiBiblioteca\\ApiBiblioteca\\Migrations\\20251020143317_Inicio.cs",
+              "RelativeDocumentMoniker": "ApiBiblioteca\\Migrations\\20251020143317_Inicio.cs",
+              "ToolTip": "C:\\PW3_AG\\ApiBiblioteca\\ApiBiblioteca\\Migrations\\20251020143317_Inicio.cs",
+              "RelativeToolTip": "ApiBiblioteca\\Migrations\\20251020143317_Inicio.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T14:33:17.156Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AgenteController.cs",
+              "DocumentMoniker": "C:\\PW3_AG\\ApiBiblioteca\\ApiBiblioteca\\Controllers\\AgenteController.cs",
+              "RelativeDocumentMoniker": "ApiBiblioteca\\Controllers\\AgenteController.cs",
+              "ToolTip": "C:\\PW3_AG\\ApiBiblioteca\\ApiBiblioteca\\Controllers\\AgenteController.cs",
+              "RelativeToolTip": "ApiBiblioteca\\Controllers\\AgenteController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T14:32:54.597Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "20251020143027_Inicial.cs",
+              "DocumentMoniker": "C:\\PW3_AG\\ApiBiblioteca\\ApiBiblioteca\\Migrations\\20251020143027_Inicial.cs",
+              "RelativeDocumentMoniker": "ApiBiblioteca\\Migrations\\20251020143027_Inicial.cs",
+              "ToolTip": "C:\\PW3_AG\\ApiBiblioteca\\ApiBiblioteca\\Migrations\\20251020143027_Inicial.cs",
+              "RelativeToolTip": "ApiBiblioteca\\Migrations\\20251020143027_Inicial.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T14:30:27.619Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "20251020142918_Inicial.cs",
+              "DocumentMoniker": "C:\\PW3_AG\\ApiBiblioteca\\ApiBiblioteca\\Migrations\\20251020142918_Inicial.cs",
+              "RelativeDocumentMoniker": "ApiBiblioteca\\Migrations\\20251020142918_Inicial.cs",
+              "ToolTip": "C:\\PW3_AG\\ApiBiblioteca\\ApiBiblioteca\\Migrations\\20251020142918_Inicial.cs",
+              "RelativeToolTip": "ApiBiblioteca\\Migrations\\20251020142918_Inicial.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T14:29:18.615Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "20251020142849_Inicial.cs",
+              "DocumentMoniker": "C:\\PW3_AG\\ApiBiblioteca\\ApiBiblioteca\\Migrations\\20251020142849_Inicial.cs",
+              "RelativeDocumentMoniker": "ApiBiblioteca\\Migrations\\20251020142849_Inicial.cs",
+              "ToolTip": "C:\\PW3_AG\\ApiBiblioteca\\ApiBiblioteca\\Migrations\\20251020142849_Inicial.cs",
+              "RelativeToolTip": "ApiBiblioteca\\Migrations\\20251020142849_Inicial.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T14:28:49.419Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "20251020142758_Inicial.cs",
+              "DocumentMoniker": "C:\\PW3_AG\\ApiBiblioteca\\ApiBiblioteca\\Migrations\\20251020142758_Inicial.cs",
+              "RelativeDocumentMoniker": "ApiBiblioteca\\Migrations\\20251020142758_Inicial.cs",
+              "ToolTip": "C:\\PW3_AG\\ApiBiblioteca\\ApiBiblioteca\\Migrations\\20251020142758_Inicial.cs",
+              "RelativeToolTip": "ApiBiblioteca\\Migrations\\20251020142758_Inicial.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T14:27:58.753Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Prospecto.cs",
+              "DocumentMoniker": "C:\\PW3_AG\\ApiBiblioteca\\ApiBiblioteca\\Modelos\\Prospecto.cs",
+              "RelativeDocumentMoniker": "ApiBiblioteca\\Modelos\\Prospecto.cs",
+              "ToolTip": "C:\\PW3_AG\\ApiBiblioteca\\ApiBiblioteca\\Modelos\\Prospecto.cs",
+              "RelativeToolTip": "ApiBiblioteca\\Modelos\\Prospecto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T14:09:52.79Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Agente.cs",
+              "DocumentMoniker": "C:\\PW3_AG\\ApiBiblioteca\\ApiBiblioteca\\Modelos\\Agente.cs",
+              "RelativeDocumentMoniker": "ApiBiblioteca\\Modelos\\Agente.cs",
+              "ToolTip": "C:\\PW3_AG\\ApiBiblioteca\\ApiBiblioteca\\Modelos\\Agente.cs",
+              "RelativeToolTip": "ApiBiblioteca\\Modelos\\Agente.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T14:02:19.384Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\PW3_AG\\ApiBiblioteca\\ApiBiblioteca\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "ApiBiblioteca\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\PW3_AG\\ApiBiblioteca\\ApiBiblioteca\\Properties\\launchSettings.json",
+              "RelativeToolTip": "ApiBiblioteca\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-13T14:46:04.271Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "LibroController.cs",
+              "DocumentMoniker": "C:\\PW3_AG\\ApiBiblioteca\\ApiBiblioteca\\Controllers\\LibroController.cs",
+              "RelativeDocumentMoniker": "ApiBiblioteca\\Controllers\\LibroController.cs",
+              "ToolTip": "C:\\PW3_AG\\ApiBiblioteca\\ApiBiblioteca\\Controllers\\LibroController.cs",
+              "RelativeToolTip": "ApiBiblioteca\\Controllers\\LibroController.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAA1wA4AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-13T14:28:10.145Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "AutorController.cs",
+              "DocumentMoniker": "C:\\PW3_AG\\ApiBiblioteca\\ApiBiblioteca\\Controllers\\AutorController.cs",
+              "RelativeDocumentMoniker": "ApiBiblioteca\\Controllers\\AutorController.cs",
+              "ToolTip": "C:\\PW3_AG\\ApiBiblioteca\\ApiBiblioteca\\Controllers\\AutorController.cs",
+              "RelativeToolTip": "ApiBiblioteca\\Controllers\\AutorController.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAowEEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-13T13:50:00.399Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\PW3_AG\\ApiBiblioteca\\ApiBiblioteca\\appsettings.json",
+              "RelativeDocumentMoniker": "ApiBiblioteca\\appsettings.json",
+              "ToolTip": "C:\\PW3_AG\\ApiBiblioteca\\ApiBiblioteca\\appsettings.json",
+              "RelativeToolTip": "ApiBiblioteca\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-10T14:31:48.201Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\PW3_AG\\ApiBiblioteca\\ApiBiblioteca\\Program.cs",
+              "RelativeDocumentMoniker": "ApiBiblioteca\\Program.cs",
+              "ToolTip": "C:\\PW3_AG\\ApiBiblioteca\\ApiBiblioteca\\Program.cs",
+              "RelativeToolTip": "ApiBiblioteca\\Program.cs",
+              "ViewState": "AgIAACkAAAAAAAAAAAAuwD4AAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-10T14:09:23.549Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "ApplicationDBContext.cs",
+              "DocumentMoniker": "C:\\PW3_AG\\ApiBiblioteca\\ApiBiblioteca\\Context\\ApplicationDBContext.cs",
+              "RelativeDocumentMoniker": "ApiBiblioteca\\Context\\ApplicationDBContext.cs",
+              "ToolTip": "C:\\PW3_AG\\ApiBiblioteca\\ApiBiblioteca\\Context\\ApplicationDBContext.cs",
+              "RelativeToolTip": "ApiBiblioteca\\Context\\ApplicationDBContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-10T13:58:36.527Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Libro.cs",
+              "DocumentMoniker": "C:\\PW3_AG\\ApiBiblioteca\\ApiBiblioteca\\Modelos\\Libro.cs",
+              "RelativeDocumentMoniker": "ApiBiblioteca\\Modelos\\Libro.cs",
+              "ToolTip": "C:\\PW3_AG\\ApiBiblioteca\\ApiBiblioteca\\Modelos\\Libro.cs",
+              "RelativeToolTip": "ApiBiblioteca\\Modelos\\Libro.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAAAAgAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-10T13:39:54.635Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Autor.cs",
+              "DocumentMoniker": "C:\\PW3_AG\\ApiBiblioteca\\ApiBiblioteca\\Modelos\\Autor.cs",
+              "RelativeDocumentMoniker": "ApiBiblioteca\\Modelos\\Autor.cs",
+              "ToolTip": "C:\\PW3_AG\\ApiBiblioteca\\ApiBiblioteca\\Modelos\\Autor.cs",
+              "RelativeToolTip": "ApiBiblioteca\\Modelos\\Autor.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-10T13:39:44.8Z"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 536,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
